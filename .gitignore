@@ -1,0 +1,41 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Angular / Ionic
+dist/
+www/
+.angular/
+.next/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Capacitor
+android/
+ios/
+.capacitor/
+
+# Build artifacts
+*.js.map
+*.css.map
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Testing
+coverage/

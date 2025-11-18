@@ -1,0 +1,23 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/tabs/movies-to-watch"></ion-back-button>
+    </ion-buttons>
+    <ion-title>config</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+ 
+  <ion-list>
+    <ion-item>
+      <ion-icon slot="start" name="contrast-outline"></ion-icon>
+      <ion-label>{{ 'pages.config.themeLabel' | translate }}</ion-label>
+      <ion-select interface="action-sheet" [(ngModel)]="currentTheme" (ionChange)="onThemeChange($event)">
+        <ion-select-option value="light" icon="sunny-outline">{{ 'theme.light' | translate }}</ion-select-option>
+        <ion-select-option value="dark" icon="moon-outline">{{ 'theme.dark' | translate }}</ion-select-option>
+        <ion-select-option value="system" icon="hardware-chip-outline">{{ 'theme.system' | translate }}</ion-select-option>
+      </ion-select>
+    </ion-item>
+  </ion-list>
+</ion-content>

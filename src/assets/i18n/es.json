@@ -1,0 +1,27 @@
+{
+  "app": {
+    "title": "watchy"
+  },
+  "tabs": {
+    "movies": "Películas",
+    "series": "Series"
+  },
+  "pages": {
+    "movies": {
+      "title": "Películas pendientes"
+    },
+    "series": {
+      "title": "Series pendientes"
+    },
+    "config": {
+      "title": "Configuración",
+      "themeLabel": "Tema"
+    }
+  },
+  "theme": {
+    "light": "Claro",
+    "dark": "Oscuro",
+    "system": "Sistema"
+  }
+
+}
